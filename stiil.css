@@ -77,19 +77,23 @@ html { scroll-behavior: smooth; }
 .triip.alla.sinine { left: calc(50% - 26rem - 1.4rem); height: 16vh; }
 .triip.alla.valge { left: calc(50% - 26rem - 2.63rem); width: .55rem; height: 22vh; filter: drop-shadow(0 0 16px rgba(160, 140, 110, .35)); }
 @media (max-width: 799px) {
+  /* Ribad fikseeritud ekraani servadesse, mitte esipildi külge */
+  .triibud { position: fixed; inset: 0; z-index: 1; pointer-events: none; }
   .triip.ule, .triip.alla { width: .45rem; }
-  .triip.ule.oranz { right: .2rem; }
-  .triip.ule.valge { right: .91rem; width: .22rem; }
-  .triip.ule.sinine { right: 1.4rem; }
-  .triip.alla.oranz { left: .2rem; }
-  .triip.alla.sinine { left: .8rem; }
-  .triip.alla.valge { left: 1.5rem; width: .22rem; }
+  .triip.ule.oranz { right: .2rem; height: 40dvh; }
+  .triip.ule.valge { right: .91rem; width: .22rem; height: 28dvh; }
+  .triip.ule.sinine { right: 1.4rem; height: 22dvh; }
+  .triip.alla.oranz { left: .2rem; height: 28dvh; }
+  .triip.alla.sinine { left: .8rem; height: 16dvh; }
+  .triip.alla.valge { left: 1.5rem; width: .22rem; height: 20dvh; }
 
-  /* Telefonivaates rõngad poole väiksemaks ja kompaktsemalt koos */
+  /* Esipilt kohaneb zoomi ja viewportiga */
   .foto-rongad {
-    height: 9.5rem;
-    width: min(18rem, 96vw);
-    top: 2vh;
+    height: min(9.5rem, 28dvh);
+    width: min(18rem, 92vw);
+    top: 1.5dvh;
+    position: relative;
+    z-index: 2;
   }
   .foto-rong {
     width: 7.2rem;
