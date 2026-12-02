@@ -63,19 +63,19 @@ html { scroll-behavior: smooth; }
 @keyframes poor-valge { to { transform: rotate(360deg); } }
 @keyframes poor-sinine { to { transform: rotate(360deg); } }
 @keyframes poor-oranz { to { transform: rotate(-360deg); } }
-.triibud { position: fixed; inset: 0; z-index: 0; pointer-events: none; }
+.triibud { position: fixed; inset: 0; z-index: 1; pointer-events: none; }
 .triip { position: absolute; }
 .triip.oranz { background: var(--riba-oranz); }
 .triip.sinine { background: var(--riba-sinine); }
 .triip.valge { background: #fff; }
 .triip.ule { top: 0; width: 1.4rem; }
-.triip.ule.oranz { right: calc(50% - 26rem - 3.2rem); height: 56vh; }
-.triip.ule.valge { right: calc(50% - 26rem - 1.25rem); width: .7rem; height: 38vh; filter: drop-shadow(0 0 16px rgba(160, 140, 110, .35)); }
-.triip.ule.sinine { right: calc(50% - 26rem); height: 26vh; }
+.triip.ule.oranz { right: calc(50% - 26rem - 3.2rem); height: 56dvh; }
+.triip.ule.valge { right: calc(50% - 26rem - 1.25rem); width: .7rem; height: 38dvh; filter: drop-shadow(0 0 16px rgba(160, 140, 110, .35)); }
+.triip.ule.sinine { right: calc(50% - 26rem); height: 26dvh; }
 .triip.alla { bottom: 0; width: 1.1rem; }
-.triip.alla.oranz { left: calc(50% - 26rem - 4.4rem); height: 32vh; }
-.triip.alla.sinine { left: calc(50% - 26rem - 1.4rem); height: 16vh; }
-.triip.alla.valge { left: calc(50% - 26rem - 2.63rem); width: .55rem; height: 22vh; filter: drop-shadow(0 0 16px rgba(160, 140, 110, .35)); }
+.triip.alla.oranz { left: calc(50% - 26rem - 4.4rem); height: 32dvh; }
+.triip.alla.sinine { left: calc(50% - 26rem - 1.4rem); height: 16dvh; }
+.triip.alla.valge { left: calc(50% - 26rem - 2.63rem); width: .55rem; height: 22dvh; filter: drop-shadow(0 0 16px rgba(160, 140, 110, .35)); }
 @media (max-width: 799px) {
   /* Ribad fikseeritud ekraani servadesse, mitte esipildi külge */
   .triibud { position: fixed; inset: 0; z-index: 1; pointer-events: none; }
