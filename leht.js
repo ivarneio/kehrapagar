@@ -705,6 +705,17 @@
           rong.style.transform = "scale(1)";
         }, 400);
       }, viivitus);
+      rong.style.pointerEvents = "auto";
+      rong.style.cursor = "pointer";
+      rong.addEventListener("mouseenter", function () {
+        rong.style.zIndex = "100";
+        rong.style.transform = "scale(2.4)";
+        rong.style.transition = "transform 0.35s ease";
+      });
+      rong.addEventListener("mouseleave", function () {
+        rong.style.zIndex = String(idx);
+        rong.style.transform = "scale(1)";
+      });
       viivitus += 220;
     });
   }
