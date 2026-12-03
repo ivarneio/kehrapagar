@@ -211,7 +211,8 @@ h1 { font-size: 1.7rem; }
 .pealeht { display: none; }
 .ringi-koht { min-height: 46vh; pointer-events: none; }
 @media (max-width: 799px) {
-  .ringi-koht { min-height: 10rem; }
+  .ringi-koht { min-height: 0; }
+  .foto-rongad { margin-bottom: 0.6rem; }
 }
 h2 { font-size: 1.25rem; }
 #tooted > h2 { display: none; }
