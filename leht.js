@@ -1263,7 +1263,7 @@
         sinine: (suurused.sinine || 32) * vmin * kordaja,
         oranz: (suurused.oranz || 36) * vmin * kordaja
       };
-      var kylg = 4.2 * vmin * kordaja;
+      var kylg = 2.8 * vmin * kordaja;
       var korgus = kylg * Math.sqrt(3) / 2;
       var w = kylg + Math.max(d.valge, d.sinine, d.oranz);
       var h = korgus + Math.max(d.valge, d.sinine, d.oranz);
