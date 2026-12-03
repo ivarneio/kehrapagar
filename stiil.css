@@ -838,3 +838,14 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
     right: auto;
   }
 }
+
+.galerii-rong {
+  position: absolute;
+  pointer-events: none;
+}
+.galerii-rong .rong-pilt {
+  z-index: 2;
+}
+.galerii-rong .toode {
+  z-index: 1;
+}

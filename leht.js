@@ -653,27 +653,55 @@
     return (nupp.getAttribute("data-tekst-et") || "").trim();
   }
 
-  function naitaKuju(src, silt, kollaaz, tekst) {
-    // Remove all previous images immediately to avoid double layers
-    kujud.querySelectorAll(".kuju").forEach(function (el) { el.remove(); });
-    var kast = document.createElement("figure");
-    kast.className = kollaaz ? "kuju kollaaz" : "kuju";
-    kast.style.position = "absolute";
-    kast.style.inset = "0";
-    kast.style.transform = "translateX(100%)";
-    kast.style.transition = "transform 0.5s ease";
-    var img = document.createElement("img");
-    img.src = src;
-    img.alt = silt || "";
-    kast.appendChild(img);
-    if (silt) {
-      var s = document.createElement("span");
-      s.textContent = silt;
-      kast.appendChild(s);
-    }
-    kujud.appendChild(kast);
-    requestAnimationFrame(function () {
-      kast.style.transform = "translateX(0)";
+  var rongVarvid = ["pildid/ring-oranz.png", "pildid/ring-sinine.png", "pildid/ring-valge.png"];
+  function naitaRongad(pildid, silt) {
+    kujud.innerHTML = "";
+    kujud.style.position = "relative";
+    kujud.style.display = "flex";
+    kujud.style.justifyContent = "center";
+    kujud.style.alignItems = "center";
+    kujud.style.minHeight = "60vh";
+    var viivitus = 0;
+    pildid.forEach(function (src, idx) {
+      var rong = document.createElement("span");
+      rong.className = "galerii-rong";
+      rong.style.position = "absolute";
+      rong.style.width = "12rem";
+      rong.style.height = "12rem";
+      rong.style.opacity = "0";
+      rong.style.transform = "scale(0.2)";
+      rong.style.transition = "opacity 0.4s ease, transform 0.8s cubic-bezier(0.34, 1.56, 0.64, 1)";
+      rong.style.zIndex = String(idx);
+      rong.style.marginLeft = (idx * 2.2) + "rem";
+      rong.style.marginTop = (idx * 0.8) + "rem";
+      var ring = document.createElement("img");
+      ring.className = "rong-pilt";
+      ring.src = rongVarvid[idx % rongVarvid.length];
+      ring.style.position = "absolute";
+      ring.style.inset = "0";
+      ring.style.width = "100%";
+      ring.style.height = "100%";
+      ring.style.objectFit = "contain";
+      var toode = document.createElement("img");
+      toode.className = "toode";
+      toode.src = src;
+      toode.style.position = "absolute";
+      toode.style.inset = "18%";
+      toode.style.width = "64%";
+      toode.style.height = "64%";
+      toode.style.objectFit = "cover";
+      toode.style.borderRadius = "50%";
+      rong.appendChild(ring);
+      rong.appendChild(toode);
+      kujud.appendChild(rong);
+      setTimeout(function () {
+        rong.style.opacity = "1";
+        rong.style.transform = "scale(1.1)";
+        setTimeout(function () {
+          rong.style.transform = "scale(1)";
+        }, 400);
+      }, viivitus);
+      viivitus += 220;
     });
   }
 
@@ -743,13 +771,7 @@
     if (galeriiTaimer) { clearTimeout(galeriiTaimer); galeriiTaimer = null; }
     if (!pildid.length) return;
     var i = 0;
-    function samm() {
-      if (!pildid.length) return;
-      naitaKuju(pildid[i], silt, false, tekst);
-      i = (i + 1) % pildid.length;
-      galeriiTaimer = setTimeout(samm, 2000);
-    }
-    samm();
+    naitaRongad(pildid, silt);
     if (galeriiVorm && nupp.getAttribute("data-tellitav") === "jah") {
       var hinnad = {};
       try { hinnad = JSON.parse(nupp.getAttribute("data-hinnad") || "{}"); } catch (err) {}
