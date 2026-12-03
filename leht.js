@@ -707,15 +707,23 @@
       }, viivitus);
       rong.style.pointerEvents = "auto";
       rong.style.cursor = "pointer";
-      rong.addEventListener("mouseenter", function () {
+      function suurenda() {
         rong.style.zIndex = "100";
         rong.style.transform = "scale(2.4)";
         rong.style.transition = "transform 0.35s ease";
-      });
-      rong.addEventListener("mouseleave", function () {
+      }
+      function kahanda() {
         rong.style.zIndex = String(idx);
         rong.style.transform = "scale(1)";
-      });
+      }
+      rong.addEventListener("mouseenter", suurenda);
+      rong.addEventListener("mouseleave", kahanda);
+      rong.addEventListener("touchstart", function (e) {
+        e.preventDefault();
+        suurenda();
+      }, { passive: false });
+      rong.addEventListener("touchend", kahanda);
+      rong.addEventListener("touchcancel", kahanda);
       viivitus += 220;
     });
   }
