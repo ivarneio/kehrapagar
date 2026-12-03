@@ -672,8 +672,12 @@
       rong.style.transform = "scale(0.2)";
       rong.style.transition = "opacity 0.4s ease, transform 0.8s cubic-bezier(0.34, 1.56, 0.64, 1)";
       rong.style.zIndex = String(idx);
-      rong.style.marginLeft = (idx * 2.2) + "rem";
-      rong.style.marginTop = (idx * 0.8) + "rem";
+      // Kolmnurga moodi paigutus, et tekiks ühisosa
+      var nurk = idx % 3;
+      var offsetX = [0, 3.2, 1.6][nurk];
+      var offsetY = [0, 0.4, -2.4][nurk];
+      rong.style.left = "calc(50% - 6rem + " + offsetX + "rem)";
+      rong.style.top = "calc(50% - 6rem + " + offsetY + "rem)";
       var ring = document.createElement("img");
       ring.className = "rong-pilt";
       ring.src = rongVarvid[idx % rongVarvid.length];
