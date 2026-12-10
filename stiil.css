@@ -101,7 +101,7 @@ html { scroll-behavior: smooth; }
   .triip.ule.sinine { right: 1.4rem; height: 22dvh; }
   .triip.alla.oranz { left: .2rem; height: 28dvh; }
   .triip.alla.sinine { left: .8rem; height: 16dvh; }
-  .triip.alla.valge { left: 1.2rem; width: .8rem; height: 40dvh; z-index: 2; }
+  .triip.alla.valge { left: .8rem; width: .22rem; height: 26dvh; }
 
   /* Esipilt kohaneb zoomi ja viewportiga */
   .foto-rongad {
