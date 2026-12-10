@@ -666,18 +666,20 @@
       var rong = document.createElement("span");
       rong.className = "galerii-rong";
       rong.style.position = "absolute";
-      rong.style.width = "36rem";
-      rong.style.height = "36rem";
+      var suurus = window.innerWidth < 800 ? 14 : 28;
+      rong.style.width = suurus + "rem";
+      rong.style.height = suurus + "rem";
       rong.style.opacity = "0";
       rong.style.transform = "scale(0.2)";
       rong.style.transition = "opacity 0.4s ease, transform 0.8s cubic-bezier(0.34, 1.56, 0.64, 1)";
       rong.style.zIndex = String(idx);
-      // Suurem, max ~15% kattumine
+      // Kattumine alla 15%, suurus vastavalt ekraanile
       var nurk = idx % 3;
-      var offsetX = [0, 22, 11][nurk];
-      var offsetY = [0, 2, -16][nurk];
-      rong.style.left = "calc(50% - 18rem + " + offsetX + "rem)";
-      rong.style.top = "calc(50% - 18rem + " + offsetY + "rem)";
+      var samm = suurus * 0.55;
+      var offsetX = [0, samm, samm * 0.5][nurk];
+      var offsetY = [0, samm * 0.1, -samm * 0.7][nurk];
+      rong.style.left = "calc(50% - " + (suurus / 2) + "rem + " + offsetX + "rem)";
+      rong.style.top = "calc(50% - " + (suurus / 2) + "rem + " + offsetY + "rem)";
       var ring = document.createElement("img");
       ring.className = "rong-pilt";
       ring.src = rongVarvid[idx % rongVarvid.length];
