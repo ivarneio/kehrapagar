@@ -786,19 +786,25 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
 @media (max-width: 799px) {
   .grupid .grupp.lahti > button { width: calc(100% - 1rem); margin: 0 .5rem; }
 }
-.grupid .grupp { position: relative; z-index: 1; }
-.grupid .grupp + .grupp { margin-top: 24px; }
-.grupid .grupp + .grupp::before {
+
+.grupid {
+  position: relative;
+}
+.grupid::before {
   content: "";
   position: absolute;
-  left: auto;
-  right: 6px;
-  top: -18px;
-  width: var(--valge, 66.7%);
-  height: .55rem;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 14px;
   background: #fff;
+  z-index: 0;
   filter: drop-shadow(0 0 10px rgba(160, 140, 110, .30));
+  pointer-events: none;
 }
+.grupid .grupp { position: relative; z-index: 1; }
+.grupid .grupp + .grupp { margin-top: 24px; }
+
 
 @media (max-width: 799px) {
   .grupid {
@@ -822,10 +828,7 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
     margin-left: .6rem !important;
     margin-right: .6rem !important;
   }
-  .grupid .grupp + .grupp::before {
-    right: 0;
-    height: .18rem;
-  }
+  
 }
 
 @media (min-width: 800px) {
@@ -842,10 +845,7 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
     padding-left: 1rem;
     padding-right: 1rem;
   }
-  .grupid .grupp + .grupp::before {
-    left: 6px;
-    right: auto;
-  }
+  
 }
 
 .galerii-rong {
