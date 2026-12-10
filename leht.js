@@ -666,18 +666,18 @@
       var rong = document.createElement("span");
       rong.className = "galerii-rong";
       rong.style.position = "absolute";
-      var suurus = window.innerWidth < 800 ? 14 : 28;
+      var suurus = window.innerWidth < 800 ? 11 : 28;
       rong.style.width = suurus + "rem";
       rong.style.height = suurus + "rem";
       rong.style.opacity = "0";
       rong.style.transform = "scale(0.2)";
       rong.style.transition = "opacity 0.4s ease, transform 0.8s cubic-bezier(0.34, 1.56, 0.64, 1)";
       rong.style.zIndex = String(idx);
-      // Kattumine alla 15%, suurus vastavalt ekraanile
+      // Keskendatud, telefonis väiksem, max ~15% kattumine
       var nurk = idx % 3;
-      var samm = suurus * 0.55;
-      var offsetX = [0, samm, samm * 0.5][nurk];
-      var offsetY = [0, samm * 0.1, -samm * 0.7][nurk];
+      var samm = suurus * 0.42;
+      var offsetX = [0, samm, -samm * 0.5][nurk];
+      var offsetY = [0, samm * 0.15, -samm * 0.65][nurk];
       rong.style.left = "calc(50% - " + (suurus / 2) + "rem + " + offsetX + "rem)";
       rong.style.top = "calc(50% - " + (suurus / 2) + "rem + " + offsetY + "rem)";
       var ring = document.createElement("img");
