@@ -666,18 +666,18 @@
       var rong = document.createElement("span");
       rong.className = "galerii-rong";
       rong.style.position = "absolute";
-      rong.style.width = "12rem";
-      rong.style.height = "12rem";
+      rong.style.width = "36rem";
+      rong.style.height = "36rem";
       rong.style.opacity = "0";
       rong.style.transform = "scale(0.2)";
       rong.style.transition = "opacity 0.4s ease, transform 0.8s cubic-bezier(0.34, 1.56, 0.64, 1)";
       rong.style.zIndex = String(idx);
-      // Kolmnurga moodi paigutus, et tekiks ühisosa
+      // Suurem, max ~15% kattumine
       var nurk = idx % 3;
-      var offsetX = [0, 3.2, 1.6][nurk];
-      var offsetY = [0, 0.4, -2.4][nurk];
-      rong.style.left = "calc(50% - 6rem + " + offsetX + "rem)";
-      rong.style.top = "calc(50% - 6rem + " + offsetY + "rem)";
+      var offsetX = [0, 22, 11][nurk];
+      var offsetY = [0, 2, -16][nurk];
+      rong.style.left = "calc(50% - 18rem + " + offsetX + "rem)";
+      rong.style.top = "calc(50% - 18rem + " + offsetY + "rem)";
       var ring = document.createElement("img");
       ring.className = "rong-pilt";
       ring.src = rongVarvid[idx % rongVarvid.length];
