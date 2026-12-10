@@ -806,8 +806,8 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
   }
   .grupid::after { display: none; }
   .grupid .grupp > button {
-    width: 17.5rem !important;
-    max-width: 92vw !important;
+    width: 15rem !important;
+    max-width: 78vw !important;
     margin-left: auto !important;
     margin-right: .6rem !important;
     border-radius: 1rem 0 1rem 1rem;
@@ -832,9 +832,9 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
     right: auto;
   }
   .grupid .grupp > button {
-    margin-left: 6px;
+    margin-left: 1.8rem;
     margin-right: auto;
-    width: calc(66.7% - 6px);
+    width: calc(66.7% - 1.8rem);
     border-radius: 0 1rem 1rem 1rem;
     text-align: left;
     padding-left: 1rem;
