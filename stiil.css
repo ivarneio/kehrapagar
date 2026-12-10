@@ -794,7 +794,7 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
   right: 6px;
   top: -18px;
   width: var(--valge, 66.7%);
-  height: 12px;
+  height: .55rem;
   background: #fff;
   filter: drop-shadow(0 0 10px rgba(160, 140, 110, .30));
 }
@@ -823,6 +823,7 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
   }
   .grupid .grupp + .grupp::before {
     right: 0;
+    height: .18rem;
   }
 }
 
