@@ -97,11 +97,11 @@ html { scroll-behavior: smooth; }
   .triibud { position: fixed; inset: 0; z-index: 1; pointer-events: none; }
   .triip.ule, .triip.alla { width: .45rem; }
   .triip.ule.oranz { right: .2rem; height: 40dvh; }
-  .triip.ule.valge { right: 1.2rem; width: .55rem; height: 36dvh; }
+  .triip.ule.valge { right: 2.5rem; width: .7rem; height: 36dvh; }
   .triip.ule.sinine { right: 1.4rem; height: 22dvh; }
   .triip.alla.oranz { left: .2rem; height: 28dvh; }
   .triip.alla.sinine { left: .8rem; height: 16dvh; }
-  .triip.alla.valge { left: 1.6rem; width: .55rem; height: 32dvh; }
+  .triip.alla.valge { left: 2.8rem; width: .7rem; height: 32dvh; }
 
   /* Esipilt kohaneb zoomi ja viewportiga */
   .foto-rongad {
