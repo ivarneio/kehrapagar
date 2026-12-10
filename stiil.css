@@ -91,7 +91,7 @@ html { scroll-behavior: smooth; }
 .triip.alla.valge { left: calc(50% - 26rem - 2.63rem); width: .55rem; height: 22dvh; filter: drop-shadow(0 0 16px rgba(160, 140, 110, .35)); }
 @media (max-width: 799px) {
   /* Tooteribad 10px eemale vasakpoolsest valgest püstisest ribast */
-  .grupid { margin-left: 10px; }
+  .grupid { margin-left: 1.8rem; }
   /* Ribad fikseeritud ekraani servadesse, mitte esipildi külge */
   .triibud { position: fixed; inset: 0; z-index: 1; pointer-events: none; }
   .triip.ule, .triip.alla { width: .45rem; }
