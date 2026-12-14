@@ -83,9 +83,9 @@ html { scroll-behavior: smooth; }
 .triip.sinine { background: var(--riba-sinine); }
 .triip.valge { background: #fff; }
 .triip.ule { top: 0; width: 1.4rem; }
-.triip.ule.oranz { left: calc(50% - 26rem - 3.2rem); height: 56dvh; }
-.triip.ule.valge { left: calc(50% - 26rem - 1.6rem); height: 45dvh; width: .55rem;  }
-.triip.ule.sinine { left: calc(50% - 26rem); height: 26dvh; }
+.triip.ule.oranz { right: calc(50% - 26rem - 3.2rem); height: 56dvh; }
+.triip.ule.valge { right: calc(50% - 26rem - 1.6rem); height: 45dvh; width: .55rem;  }
+.triip.ule.sinine { right: calc(50% - 26rem); height: 26dvh; }
 .triip.alla { bottom: 0; width: 1.1rem; }
 .triip.alla.oranz { left: calc(50% - 26rem - 4.4rem); height: 32dvh; }
 .triip.alla.sinine { left: calc(50% - 26rem - 1.4rem); height: 16dvh; }

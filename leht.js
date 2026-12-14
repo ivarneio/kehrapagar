@@ -889,17 +889,22 @@
       koht.offsetHeight; // force reflow
       setTimeout(function () {
         koht.style.height = window.innerWidth < 800 ? "22rem" : "38rem";
-        // Keri nii, et mullid oleksid keskel
-        setTimeout(function () {
-          var rect = koht.getBoundingClientRect();
-          var kesk = window.innerHeight / 2;
-          var nihe = rect.top + rect.height / 2 - kesk;
-          window.scrollBy({ top: nihe, behavior: "smooth" });
-        }, 100);
       }, 10);
     }
     // Näita mulle
     naitaRongadInPlace(pildid, silt, sisu);
+    // Tsentreeri mullid sujuvalt
+    setTimeout(function () {
+      var koht = sisu.closest(".galerii-koht");
+      if (koht) {
+        var rect = koht.getBoundingClientRect();
+        var kesk = window.innerHeight / 2;
+        var nihe = rect.top + rect.height / 2 - kesk;
+        if (Math.abs(nihe) > 20) {
+          window.scrollBy({ top: nihe, behavior: "smooth" });
+        }
+      }
+    }, 200);
     if (galeriiVorm && nupp.getAttribute("data-tellitav") === "jah") {
       var hinnad = {};
       try { hinnad = JSON.parse(nupp.getAttribute("data-hinnad") || "{}"); } catch (err) {}
