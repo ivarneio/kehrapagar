@@ -84,7 +84,7 @@ html { scroll-behavior: smooth; }
 .triip.valge { background: #fff; }
 .triip.ule { top: 0; width: 1.4rem; }
 .triip.ule.oranz { right: calc(50% - 26rem - 3.2rem); height: 56dvh; }
-.triip.ule.valge { right: calc(1rem + 22vw); height: 45dvh; width: 14px;  }
+.triip.ule.valge { right: calc(1rem + 22vw); height: 45dvh; width: 5px;  }
 .triip.ule.sinine { right: calc(50% - 26rem); height: 26dvh; }
 .triip.alla { bottom: 0; width: 1.1rem; }
 .triip.alla.oranz { left: calc(50% - 26rem - 4.4rem); height: 32dvh; }
@@ -97,7 +97,7 @@ html { scroll-behavior: smooth; }
   .triibud { position: fixed; inset: 0; z-index: 1; pointer-events: none; }
   .triip.ule, .triip.alla { width: .45rem; }
   .triip.ule.oranz { right: calc(50% - 26rem - 3.2rem); height: 56dvh; }
-  .triip.ule.valge { right: calc(1rem + 22vw); height: 45dvh; width: 14px;  }
+  .triip.ule.valge { right: calc(1rem + 22vw); height: 45dvh; width: 5px;  }
   .triip.ule.sinine { right: calc(50% - 26rem); height: 26dvh; }
   .triip.alla.oranz { left: .2rem; height: 28dvh; }
   .triip.alla.sinine { left: .8rem; height: 16dvh; }
@@ -796,7 +796,7 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
   left: 0;
   top: 0;
   bottom: 0;
-  width: 14px;
+  width: 5px;
   background: #fff;
   z-index: 0;
   filter: drop-shadow(0 0 10px rgba(160, 140, 110, .30));
@@ -813,7 +813,7 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
   top: 0;
   left: 0;
   width: var(--valge, 66%);
-  height: 14px;
+  height: 5px;
   background: #fff;
   z-index: 5;
   pointer-events: none;
