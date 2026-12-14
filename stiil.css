@@ -872,3 +872,11 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
 .galerii-rong .toode {
   z-index: 1;
 }
+
+/* Versioon footeris (ainult GitHubi lehel) */
+.jalus .versioon {
+  font-size: .65rem;
+  opacity: .5;
+  margin-right: auto;
+  font-family: monospace;
+}
