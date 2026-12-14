@@ -654,6 +654,63 @@
   }
 
   var rongVarvid = ["pildid/ring-oranz.png", "pildid/ring-sinine.png", "pildid/ring-valge.png"];
+
+  function naitaRongadInPlace(pildid, silt, konteiner) {
+    konteiner.innerHTML = "";
+    konteiner.style.position = "relative";
+    konteiner.style.display = "flex";
+    konteiner.style.justifyContent = "center";
+    konteiner.style.alignItems = "center";
+    konteiner.style.minHeight = "22rem";
+    var viivitus = 0;
+    pildid.forEach(function (src, idx) {
+      var rong = document.createElement("span");
+      rong.className = "galerii-rong";
+      rong.style.position = "absolute";
+      var suurus = window.innerWidth < 800 ? 10 : 16;
+      rong.style.width = suurus + "rem";
+      rong.style.height = suurus + "rem";
+      rong.style.opacity = "0";
+      rong.style.transform = "scale(0.2)";
+      rong.style.transition = "opacity 0.4s ease, transform 0.8s cubic-bezier(0.34, 1.56, 0.64, 1)";
+      rong.style.zIndex = String(idx);
+      var nurk = idx % 3;
+      var samm = suurus * 0.38;
+      var offsetX = [0, samm, -samm * 0.45][nurk];
+      var offsetY = [0, samm * 0.2, -samm * 0.55][nurk];
+      rong.style.left = "calc(50% - " + (suurus / 2) + "rem + " + offsetX + "rem)";
+      rong.style.top = "calc(50% - " + (suurus / 2) + "rem + " + offsetY + "rem)";
+      var ring = document.createElement("img");
+      ring.className = "rong-pilt";
+      ring.src = rongVarvid[idx % rongVarvid.length];
+      ring.style.position = "absolute";
+      ring.style.inset = "0";
+      ring.style.width = "100%";
+      ring.style.height = "100%";
+      ring.style.objectFit = "contain";
+      var toode = document.createElement("img");
+      toode.className = "toode";
+      toode.src = src;
+      toode.style.position = "absolute";
+      toode.style.inset = "18%";
+      toode.style.width = "64%";
+      toode.style.height = "64%";
+      toode.style.objectFit = "cover";
+      toode.style.borderRadius = "50%";
+      rong.appendChild(ring);
+      rong.appendChild(toode);
+      konteiner.appendChild(rong);
+      setTimeout(function () {
+        rong.style.opacity = "1";
+        rong.style.transform = "scale(1.1)";
+        setTimeout(function () {
+          rong.style.transform = "scale(1)";
+        }, 400);
+      }, viivitus);
+      viivitus += 120;
+    });
+  }
+
   function naitaRongad(pildid, silt) {
     kujud.innerHTML = "";
     kujud.style.position = "relative";
@@ -796,7 +853,23 @@
     if (galeriiTaimer) { clearTimeout(galeriiTaimer); galeriiTaimer = null; }
     if (!pildid.length) return;
     var i = 0;
-    naitaRongad(pildid, silt);
+    // In-place galerii
+    var grupp = nupp.closest(".grupp");
+    var vana = document.querySelector(".galerii-koht");
+    if (vana) vana.remove();
+    var koht = document.createElement("div");
+    koht.className = "galerii-koht";
+    var sisu = document.createElement("div");
+    sisu.className = "galerii-sisu";
+    koht.appendChild(sisu);
+    if (grupp) grupp.parentNode.insertBefore(koht, grupp.nextSibling);
+    else document.body.appendChild(koht);
+    // Animeeri avamine
+    requestAnimationFrame(function () {
+      koht.style.height = "22rem";
+    });
+    // Näita mulle
+    naitaRongadInPlace(pildid, silt, sisu);
     if (galeriiVorm && nupp.getAttribute("data-tellitav") === "jah") {
       var hinnad = {};
       try { hinnad = JSON.parse(nupp.getAttribute("data-hinnad") || "{}"); } catch (err) {}
@@ -821,7 +894,7 @@
       if (galeriiVorm) galeriiVorm.hidden = true;
       suurTelli.hidden = true;
     }
-    vaade.classList.add("sees");
+    // vaade.classList.add("sees"); // in-place galerii
   });
 
   function uuendaGaleriiHind() {

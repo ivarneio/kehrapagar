@@ -881,3 +881,23 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
   margin-right: auto;
   font-family: monospace;
 }
+
+/* In-place galerii */
+.galerii-koht {
+  overflow: hidden;
+  height: 0;
+  transition: height 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  position: relative;
+  background: transparent;
+}
+.galerii-koht.lahti {
+  height: auto;
+}
+.galerii-sisu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 22rem;
+  position: relative;
+  padding: 1rem 0;
+}
