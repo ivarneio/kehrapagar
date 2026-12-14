@@ -869,6 +869,11 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
 }
 .galerii-rong .rong-pilt {
   z-index: 2;
+  animation: keerle 12s linear infinite;
+}
+@keyframes keerle {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
 }
 .galerii-rong .toode {
   z-index: 1;
