@@ -348,6 +348,14 @@
     if (tooted && tooted.nextElementSibling !== telli) tooted.after(telli);
   }
 
+  function sulgeGalerii() {
+    var vana = document.querySelector(".galerii-koht");
+    if (vana) {
+      vana.style.height = "0";
+      setTimeout(function () { vana.remove(); }, 600);
+    }
+  }
+
   function sulgeTelliAeglaselt(valmis) {
     if (!telli || !telli.classList.contains("lahti")) {
       paneTelliKinni();
@@ -486,6 +494,7 @@
         flipKinni = true;
         liiguta(grupp, !oli);
       }
+      sulgeGalerii();
       if (telli && telli.classList.contains("lahti")) sulgeTelliAeglaselt(avaGrupp);
       else avaGrupp();
     });
