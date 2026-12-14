@@ -758,14 +758,17 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
 
 .grupid { position: relative; }
 .grupid::after {
-  display: none !important;
+  content: "";
+  position: absolute;
+  right: 0; top: 0; bottom: 0;
+  width: 6px; background: #fff;
 }
 .grupid .grupp > button {
   display: block;
-  width: calc(66.7% - 14px);
+  width: calc(66.7% - 6px);
   min-height: 2.4rem;
   height: 2.4rem;
-  margin-left: 14px;
+  margin-left: auto;
   margin-right: 6px;
   border-radius: 1rem 0 1rem 1rem;
   overflow: hidden;
@@ -800,7 +803,21 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
   pointer-events: none;
 }
 .grupid .grupp { position: relative; z-index: 1; }
-.grupid .grupp + .grupp { margin-top: 24px; }
+.grupid .grupp + .grupp {
+  margin-top: 24px;
+  position: relative;
+}
+.grupid .grupp + .grupp::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: var(--valge, 66%);
+  height: 12px;
+  background: #fff;
+  z-index: 0;
+  pointer-events: none;
+}
 
 
 @media (max-width: 799px) {
@@ -812,7 +829,7 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
   .grupid .grupp > button {
     width: 16.25rem !important;
     max-width: 85vw !important;
-    margin-left: 14px !important;
+    margin-left: auto !important;
     margin-right: .6rem !important;
     border-radius: 1rem 0 1rem 1rem;
     text-align: right;
@@ -820,9 +837,9 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
     white-space: nowrap;
   }
   .grupid .grupp.lahti > button {
-    width: calc(100% - 14px - .6rem) !important;
+    width: calc(100% - 1.2rem) !important;
     max-width: none !important;
-    margin-left: 14px !important;
+    margin-left: .6rem !important;
     margin-right: .6rem !important;
   }
   
@@ -834,9 +851,9 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
     right: auto;
   }
   .grupid .grupp > button {
-    margin-left: 14px;
+    margin-left: .9rem;
     margin-right: auto;
-    width: calc(66.7% - 14px);
+    width: calc(66.7% - .9rem);
     border-radius: 0 1rem 1rem 1rem;
     text-align: left;
     padding-left: 1rem;
