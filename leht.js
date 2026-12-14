@@ -865,9 +865,10 @@
     if (grupp) grupp.parentNode.insertBefore(koht, grupp.nextSibling);
     else document.body.appendChild(koht);
     // Animeeri avamine
-    requestAnimationFrame(function () {
+    koht.offsetHeight; // force reflow
+    setTimeout(function () {
       koht.style.height = "22rem";
-    });
+    }, 10);
     // Näita mulle
     naitaRongadInPlace(pildid, silt, sisu);
     if (galeriiVorm && nupp.getAttribute("data-tellitav") === "jah") {
