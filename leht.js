@@ -1446,3 +1446,17 @@
   });
 
 })();
+
+// Versioon GitHubist
+(function() {
+  var el = document.querySelector('.versioon');
+  if (!el) return;
+  fetch('https://api.github.com/repos/ivarneio/kehrapagar/commits/main')
+    .then(function(r) { return r.json(); })
+    .then(function(d) {
+      var hash = d.sha ? d.sha.substring(0, 7) : '?';
+      var date = d.commit && d.commit.author && d.commit.author.date ? d.commit.author.date.substring(8, 10) + '.' + d.commit.author.date.substring(5, 7) : '';
+      el.textContent = hash + ' · ' + date;
+    })
+    .catch(function() {});
+})();
