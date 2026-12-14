@@ -684,9 +684,10 @@
       rong.style.transition = "opacity 0.4s ease, transform 0.8s cubic-bezier(0.34, 1.56, 0.64, 1)";
       rong.style.zIndex = String(idx);
       var nurk = idx % 3;
-      var samm = suurus * 0.38;
-      var offsetX = [0, samm, -samm * 0.45][nurk];
-      var offsetY = [0, samm * 0.2, -samm * 0.55][nurk];
+      var S = suurus * 0.8;
+      var h = S * 0.866; // sqrt(3)/2
+      var offsetX = [0, -S / 2, S / 2][nurk];
+      var offsetY = [-h * 0.667, h * 0.333, h * 0.333][nurk];
       rong.style.left = "calc(50% - " + (suurus / 2) + "rem + " + offsetX + "rem)";
       rong.style.top = "calc(50% - " + (suurus / 2) + "rem + " + offsetY + "rem)";
       var ring = document.createElement("img");
@@ -741,9 +742,10 @@
       rong.style.transition = "opacity 0.4s ease, transform 0.8s cubic-bezier(0.34, 1.56, 0.64, 1)";
       rong.style.zIndex = String(idx);
       var nurk = idx % 3;
-      var samm = suurus * 0.38;
-      var offsetX = [0, samm, -samm * 0.45][nurk];
-      var offsetY = [0, samm * 0.2, -samm * 0.55][nurk];
+      var S = suurus * 0.8;
+      var h = S * 0.866; // sqrt(3)/2
+      var offsetX = [0, -S / 2, S / 2][nurk];
+      var offsetY = [-h * 0.667, h * 0.333, h * 0.333][nurk];
       rong.style.left = "calc(50% - " + (suurus / 2) + "rem + " + offsetX + "rem)";
       rong.style.top = "calc(50% - " + (suurus / 2) + "rem + " + offsetY + "rem)";
       var ring = document.createElement("img");
