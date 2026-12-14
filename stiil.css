@@ -897,7 +897,12 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
   display: flex;
   justify-content: center;
   align-items: center;
-  min-height: 28rem;
+  min-height: 36rem;
   position: relative;
   padding: 1rem 0;
+}
+@media (max-width: 799px) {
+  .galerii-sisu {
+    min-height: 20rem;
+  }
 }

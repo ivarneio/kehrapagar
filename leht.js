@@ -670,13 +670,13 @@
     konteiner.style.display = "flex";
     konteiner.style.justifyContent = "center";
     konteiner.style.alignItems = "center";
-    konteiner.style.minHeight = "22rem";
+    konteiner.style.minHeight = window.innerWidth < 800 ? "20rem" : "36rem";
     var viivitus = 0;
     pildid.forEach(function (src, idx) {
       var rong = document.createElement("span");
       rong.className = "galerii-rong";
       rong.style.position = "absolute";
-      var suurus = window.innerWidth < 800 ? 10 : 16;
+      var suurus = window.innerWidth < 800 ? 11 : 22;
       rong.style.width = suurus + "rem";
       rong.style.height = suurus + "rem";
       rong.style.opacity = "0";
@@ -888,7 +888,7 @@
       // Animeeri avamine
       koht.offsetHeight; // force reflow
       setTimeout(function () {
-        koht.style.height = "28rem";
+        koht.style.height = window.innerWidth < 800 ? "22rem" : "38rem";
         // Keri nii, et mullid oleksid keskel
         setTimeout(function () {
           var rect = koht.getBoundingClientRect();
