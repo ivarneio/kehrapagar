@@ -18,7 +18,7 @@ html { scroll-behavior: smooth; }
   left: 50%;
   top: 4vh;
   width: min(40rem, 96vw);
-  height: 26rem;
+  height: 32rem;
   transform: translateX(-50%);
   transform-origin: top center;
 }
@@ -105,7 +105,7 @@ html { scroll-behavior: smooth; }
 
   /* Esipilt kohaneb zoomi ja viewportiga */
   .foto-rongad {
-    height: 11.5rem;
+    height: 14rem;
     width: min(18rem, 92vw);
     top: 0.5rem;
     margin-bottom: 0.4rem;
