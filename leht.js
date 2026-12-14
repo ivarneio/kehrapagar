@@ -865,26 +865,39 @@
     // In-place galerii
     var grupp = nupp.closest(".grupp");
     var vana = document.querySelector(".galerii-koht");
-    if (vana) vana.remove();
-    var koht = document.createElement("div");
-    koht.className = "galerii-koht";
-    var sisu = document.createElement("div");
-    sisu.className = "galerii-sisu";
-    koht.appendChild(sisu);
-    if (grupp) grupp.parentNode.insertBefore(koht, grupp.nextSibling);
-    else document.body.appendChild(koht);
-    // Animeeri avamine
-    koht.offsetHeight; // force reflow
-    setTimeout(function () {
-      koht.style.height = "28rem";
-      // Keri nii, et mullid oleksid keskel
+    var sisu;
+    var onSamaGrupp = vana && grupp && vana.previousElementSibling === grupp;
+    if (onSamaGrupp) {
+      // Sama grupp, uuenda ainult sisu
+      sisu = vana.querySelector(".galerii-sisu");
+      if (!sisu) {
+        sisu = document.createElement("div");
+        sisu.className = "galerii-sisu";
+        vana.appendChild(sisu);
+      }
+    } else {
+      // Uus grupp või pole veel galeriid
+      if (vana) vana.remove();
+      var koht = document.createElement("div");
+      koht.className = "galerii-koht";
+      sisu = document.createElement("div");
+      sisu.className = "galerii-sisu";
+      koht.appendChild(sisu);
+      if (grupp) grupp.parentNode.insertBefore(koht, grupp.nextSibling);
+      else document.body.appendChild(koht);
+      // Animeeri avamine
+      koht.offsetHeight; // force reflow
       setTimeout(function () {
-        var rect = koht.getBoundingClientRect();
-        var kesk = window.innerHeight / 2;
-        var nihe = rect.top + rect.height / 2 - kesk;
-        window.scrollBy({ top: nihe, behavior: "smooth" });
-      }, 100);
-    }, 10);
+        koht.style.height = "28rem";
+        // Keri nii, et mullid oleksid keskel
+        setTimeout(function () {
+          var rect = koht.getBoundingClientRect();
+          var kesk = window.innerHeight / 2;
+          var nihe = rect.top + rect.height / 2 - kesk;
+          window.scrollBy({ top: nihe, behavior: "smooth" });
+        }, 100);
+      }, 10);
+    }
     // Näita mulle
     naitaRongadInPlace(pildid, silt, sisu);
     if (galeriiVorm && nupp.getAttribute("data-tellitav") === "jah") {
