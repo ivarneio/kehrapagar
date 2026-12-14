@@ -867,7 +867,14 @@
     // Animeeri avamine
     koht.offsetHeight; // force reflow
     setTimeout(function () {
-      koht.style.height = "22rem";
+      koht.style.height = "28rem";
+      // Keri nii, et mullid oleksid keskel
+      setTimeout(function () {
+        var rect = koht.getBoundingClientRect();
+        var kesk = window.innerHeight / 2;
+        var nihe = rect.top + rect.height / 2 - kesk;
+        window.scrollBy({ top: nihe, behavior: "smooth" });
+      }, 100);
     }, 10);
     // Näita mulle
     naitaRongadInPlace(pildid, silt, sisu);

@@ -897,7 +897,7 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
   display: flex;
   justify-content: center;
   align-items: center;
-  min-height: 22rem;
+  min-height: 28rem;
   position: relative;
   padding: 1rem 0;
 }
