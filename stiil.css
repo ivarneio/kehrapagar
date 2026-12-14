@@ -813,11 +813,11 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
   top: -18px;
   left: 0;
   width: var(--valge, 66%);
-  height: 12px;
+  height: 14px;
   background: #fff;
-  z-index: 2;
+  z-index: 5;
   pointer-events: none;
-  filter: drop-shadow(0 0 6px rgba(160, 140, 110, .25));
+  filter: drop-shadow(0 0 6px rgba(160, 140, 110, .3));
 }
 
 
