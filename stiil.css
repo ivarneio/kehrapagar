@@ -119,12 +119,12 @@ html { scroll-behavior: smooth; }
     width: 7.2rem;
     height: 7.2rem;
   }
-  .foto-rong:nth-child(1) { left: 0; top: 0; width: 6.6rem; height: 6.6rem; }
-  .foto-rong:nth-child(2) { left: 28%; top: 1.2rem; width: 8.7rem; height: 8.7rem; }
-  .foto-rong:nth-child(3) { right: 0; top: 0; width: 7.8rem; height: 7.8rem; }
-  .foto-rong:nth-child(4) { left: 4%; top: 4.8rem; width: 7rem; height: 7rem; }
-  .foto-rong:nth-child(5) { right: 2%; top: 5rem; width: 6.2rem; height: 6.2rem; }
-  .foto-rong:nth-child(6) { left: 36%; top: 5.6rem; width: 5.8rem; height: 5.8rem; }
+  .foto-rong:nth-child(1) { left: 28%; top: 0; width: 7.2rem; height: 7.2rem; z-index: 3; }
+  .foto-rong:nth-child(2) { left: 52%; top: 3.2rem; width: 7.2rem; height: 7.2rem; z-index: 2; }
+  .foto-rong:nth-child(3) { left: 4%; top: 3.2rem; width: 7.2rem; height: 7.2rem; z-index: 1; }
+  .foto-rong:nth-child(4),
+  .foto-rong:nth-child(5),
+  .foto-rong:nth-child(6) { display: none; }
 
 }
 body {
