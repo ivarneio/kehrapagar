@@ -709,6 +709,24 @@
       toode.style.borderRadius = "50%";
       rong.appendChild(ring);
       rong.appendChild(toode);
+      // Zoom hiirega ja telefonis
+      rong.style.cursor = "pointer";
+      rong.addEventListener("mouseenter", function() {
+        rong.style.transform = "scale(1.15)";
+        rong.style.zIndex = "10";
+      });
+      rong.addEventListener("mouseleave", function() {
+        rong.style.transform = "scale(1)";
+        rong.style.zIndex = String(idx);
+      });
+      rong.addEventListener("touchstart", function(e) {
+        rong.style.transform = "scale(1.15)";
+        rong.style.zIndex = "10";
+        setTimeout(function() {
+          rong.style.transform = "scale(1)";
+          rong.style.zIndex = String(idx);
+        }, 700);
+      });
       konteiner.appendChild(rong);
       setTimeout(function () {
         rong.style.opacity = "1";
