@@ -758,17 +758,14 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
 
 .grupid { position: relative; }
 .grupid::after {
-  content: "";
-  position: absolute;
-  right: 0; top: 0; bottom: 0;
-  width: 6px; background: #fff;
+  display: none !important;
 }
 .grupid .grupp > button {
   display: block;
-  width: calc(66.7% - 6px);
+  width: calc(66.7% - 14px);
   min-height: 2.4rem;
   height: 2.4rem;
-  margin-left: auto;
+  margin-left: 14px;
   margin-right: 6px;
   border-radius: 1rem 0 1rem 1rem;
   overflow: hidden;
@@ -815,7 +812,7 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
   .grupid .grupp > button {
     width: 16.25rem !important;
     max-width: 85vw !important;
-    margin-left: auto !important;
+    margin-left: 14px !important;
     margin-right: .6rem !important;
     border-radius: 1rem 0 1rem 1rem;
     text-align: right;
@@ -823,9 +820,9 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
     white-space: nowrap;
   }
   .grupid .grupp.lahti > button {
-    width: calc(100% - 1.2rem) !important;
+    width: calc(100% - 14px - .6rem) !important;
     max-width: none !important;
-    margin-left: .6rem !important;
+    margin-left: 14px !important;
     margin-right: .6rem !important;
   }
   
@@ -837,9 +834,9 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
     right: auto;
   }
   .grupid .grupp > button {
-    margin-left: .9rem;
+    margin-left: 14px;
     margin-right: auto;
-    width: calc(66.7% - .9rem);
+    width: calc(66.7% - 14px);
     border-radius: 0 1rem 1rem 1rem;
     text-align: left;
     padding-left: 1rem;
