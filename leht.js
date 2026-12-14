@@ -687,7 +687,7 @@
       var S = suurus * 0.8;
       var h = S * 0.866; // sqrt(3)/2
       var offsetX = [0, -S / 2, S / 2][nurk];
-      var offsetY = [-h * 0.667 + suurus * 0.35, h * 0.333 + suurus * 0.35, h * 0.333 + suurus * 0.35][nurk];
+      var offsetY = [-h * 0.667 + suurus * 0.175, h * 0.333 + suurus * 0.175, h * 0.333 + suurus * 0.175][nurk];
       rong.style.left = "calc(50% - " + (suurus / 2) + "rem + " + offsetX + "rem)";
       rong.style.top = "calc(50% - " + (suurus / 2) + "rem + " + offsetY + "rem)";
       var ring = document.createElement("img");
@@ -745,7 +745,7 @@
       var S = suurus * 0.8;
       var h = S * 0.866; // sqrt(3)/2
       var offsetX = [0, -S / 2, S / 2][nurk];
-      var offsetY = [-h * 0.667 + suurus * 0.35, h * 0.333 + suurus * 0.35, h * 0.333 + suurus * 0.35][nurk];
+      var offsetY = [-h * 0.667 + suurus * 0.175, h * 0.333 + suurus * 0.175, h * 0.333 + suurus * 0.175][nurk];
       rong.style.left = "calc(50% - " + (suurus / 2) + "rem + " + offsetX + "rem)";
       rong.style.top = "calc(50% - " + (suurus / 2) + "rem + " + offsetY + "rem)";
       var ring = document.createElement("img");
