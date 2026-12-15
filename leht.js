@@ -712,16 +712,12 @@
       // Zoom nagu esilehe pildid
       rong.style.cursor = "pointer";
       rong.addEventListener("mouseenter", function() {
-        rong.classList.remove("reageerib");
-        void rong.offsetWidth;
         rong.classList.add("reageerib");
       });
-      rong.addEventListener("animationend", function() {
+      rong.addEventListener("mouseleave", function() {
         rong.classList.remove("reageerib");
       });
       rong.addEventListener("touchstart", function(e) {
-        rong.classList.remove("reageerib");
-        void rong.offsetWidth;
         rong.classList.add("reageerib");
         setTimeout(function() {
           rong.classList.remove("reageerib");
