@@ -908,7 +908,7 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
   position: relative;
   background: transparent;
 }
-.galerii-rong, .galerii-rong img, .pisi img {
+.galerii-rong, .galerii-rong img, .pisi img, .foto-rong, .foto-rong img, .ring, .ring img {
   -webkit-touch-callout: none;
   -webkit-user-select: none;
   user-select: none;
