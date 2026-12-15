@@ -866,7 +866,7 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
 
 .galerii-rong {
   position: absolute;
-  pointer-events: none;
+  pointer-events: auto;
 }
 .galerii-rong .rong-pilt {
   z-index: 2;
