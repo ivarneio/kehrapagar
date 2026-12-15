@@ -914,6 +914,46 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
   user-select: none;
   -webkit-tap-highlight-color: transparent;
 }
+.toote-info {
+  display: block;
+  font-size: 0.75rem;
+  color: #666;
+  margin-top: 0.2rem;
+  cursor: pointer;
+}
+.info-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: transparent;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+}
+.info-sulge {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  background: transparent;
+  border: none;
+  font-size: 1.5rem;
+  color: #fff;
+  text-shadow: 0 0 4px #000, 0 0 8px #000;
+  cursor: pointer;
+  z-index: 101;
+}
+.info-tekst {
+  flex: 1;
+  overflow-y: auto;
+  color: #fff;
+  text-shadow: 0 0 3px #000, 0 0 6px #000, 0 0 10px #000;
+  font-size: 1rem;
+  line-height: 1.5;
+  padding: 2rem 1rem 1rem;
+}
 .galerii-koht.lahti {
   height: auto;
 }

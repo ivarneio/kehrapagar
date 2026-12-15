@@ -236,6 +236,10 @@
             link.textContent = "Lisa tellimusse";
             nupp.appendChild(link);
           }
+          var info = document.createElement("span");
+          info.className = "toote-info";
+          info.textContent = "Toote info";
+          nupp.appendChild(info);
           riba.appendChild(nupp);
         });
         seaVedaja(riba);
@@ -872,6 +876,27 @@
   }
 
   document.addEventListener("click", function (e) {
+    var infoNupp = e.target.closest ? e.target.closest(".toote-info") : null;
+    if (infoNupp) {
+      e.stopPropagation();
+      var nupp = infoNupp.closest(".pisi");
+      if (!nupp) return;
+      var tekst = tooteTekst(nupp);
+      if (!tekst) tekst = "Kirjeldust ei ole";
+      var vana = document.querySelector(".info-overlay");
+      if (vana) vana.remove();
+      var overlay = document.createElement("div");
+      overlay.className = "info-overlay";
+      overlay.innerHTML = '<button class="info-sulge" type="button">×</button><div class="info-tekst">' + tekst + '</div>';
+      var grupp = nupp.closest(".grupp");
+      var koht = document.querySelector(".galerii-koht");
+      if (koht) koht.appendChild(overlay);
+      else if (grupp) grupp.parentNode.insertBefore(overlay, grupp.nextSibling);
+      overlay.querySelector(".info-sulge").addEventListener("click", function () {
+        overlay.remove();
+      });
+      return;
+    }
     var nupp = e.target.closest ? e.target.closest(".pisi") : null;
     if (!nupp || (e.target.closest && e.target.closest(".telli-link"))) return;
     var pildid = (nupp.getAttribute("data-pildid") || "").split("|").filter(Boolean);
