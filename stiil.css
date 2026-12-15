@@ -829,6 +829,10 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
   }
   .grupid::before { left: auto; right: 0; }
   .grupid::after { display: none; }
+  .grupid .grupp + .grupp::before {
+    left: auto;
+    right: 0;
+  }
   .grupid .grupp > button {
     width: 16.25rem !important;
     max-width: 85vw !important;
