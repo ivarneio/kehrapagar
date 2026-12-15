@@ -681,7 +681,7 @@
       rong.style.height = suurus + "rem";
       rong.style.opacity = "0";
       rong.style.transform = "scale(0.2)";
-      rong.style.transition = "opacity 0.4s ease, transform 0.4s ease";
+      rong.style.transition = "opacity 0.4s ease, transform 0.3s ease";
       rong.style.zIndex = String(idx);
       var nurk = idx % 3;
       var S = suurus * 0.8;
@@ -712,15 +712,19 @@
       // Zoom nagu esilehe pildid
       rong.style.cursor = "pointer";
       rong.addEventListener("mouseenter", function() {
-        rong.classList.add("reageerib");
+        rong.style.transform = "scale(1.28)";
+        rong.style.zIndex = "20";
       });
       rong.addEventListener("mouseleave", function() {
-        rong.classList.remove("reageerib");
+        rong.style.transform = "scale(1)";
+        rong.style.zIndex = "";
       });
       rong.addEventListener("touchstart", function(e) {
-        rong.classList.add("reageerib");
+        rong.style.transform = "scale(1.28)";
+        rong.style.zIndex = "20";
         setTimeout(function() {
-          rong.classList.remove("reageerib");
+          rong.style.transform = "scale(1)";
+          rong.style.zIndex = "";
         }, 800);
       });
       konteiner.appendChild(rong);
@@ -750,7 +754,7 @@
       rong.style.height = suurus + "rem";
       rong.style.opacity = "0";
       rong.style.transform = "scale(0.2)";
-      rong.style.transition = "opacity 0.4s ease, transform 0.4s ease";
+      rong.style.transition = "opacity 0.4s ease, transform 0.3s ease";
       rong.style.zIndex = String(idx);
       var nurk = idx % 3;
       var S = suurus * 0.8;
