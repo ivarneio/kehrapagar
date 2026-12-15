@@ -823,8 +823,9 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
 
 @media (max-width: 799px) {
   .grupid {
-    width: 100vw;
-    margin-left: calc(50% - 50vw);
+    width: 100%;
+    margin-left: 0;
+    align-items: flex-end;
   }
   .grupid::before { left: auto; right: 0; }
   .grupid::after { display: none; }
