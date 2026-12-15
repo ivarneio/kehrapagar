@@ -923,4 +923,7 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
   .galerii-sisu {
     min-height: 20rem;
   }
+  .galerii-koht {
+    width: 100%;
+  }
 }
