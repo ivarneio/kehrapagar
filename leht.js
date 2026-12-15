@@ -681,7 +681,7 @@
       rong.style.height = suurus + "rem";
       rong.style.opacity = "0";
       rong.style.transform = "scale(0.2)";
-      rong.style.transition = "opacity 0.4s ease";
+      rong.style.transition = "opacity 0.4s ease, transform 0.4s ease";
       rong.style.zIndex = String(idx);
       var nurk = idx % 3;
       var S = suurus * 0.8;
@@ -726,6 +726,7 @@
       konteiner.appendChild(rong);
       setTimeout(function () {
         rong.style.opacity = "1";
+        rong.style.transform = "scale(1)";
       }, viivitus);
       viivitus += 120;
     });
@@ -749,7 +750,7 @@
       rong.style.height = suurus + "rem";
       rong.style.opacity = "0";
       rong.style.transform = "scale(0.2)";
-      rong.style.transition = "opacity 0.4s ease";
+      rong.style.transition = "opacity 0.4s ease, transform 0.4s ease";
       rong.style.zIndex = String(idx);
       var nurk = idx % 3;
       var S = suurus * 0.8;
@@ -780,6 +781,7 @@
       kujud.appendChild(rong);
       setTimeout(function () {
         rong.style.opacity = "1";
+        rong.style.transform = "scale(1)";
       }, viivitus);
       rong.style.pointerEvents = "auto";
       rong.style.cursor = "pointer";
