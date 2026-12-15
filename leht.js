@@ -372,6 +372,7 @@
   function avaLeht(leht) {
     if (!leht || !lava) return;
     function ava() {
+      sulgeKoik();
       document.querySelectorAll(".tekstileht").forEach(function (x) {
         if (x !== leht) { x.hidden = true; x.classList.remove("lahti"); }
       });
