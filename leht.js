@@ -247,6 +247,8 @@
     grupp.classList.remove("lahti");
     var riba = grupp.querySelector(".riba");
     if (riba) riba.classList.remove("sisse");
+    var info = document.querySelector(".toote-info-link");
+    if (info) info.remove();
   }
 
   var lava = document.querySelector(".grupid");
@@ -882,8 +884,9 @@
       var overlay = document.createElement("div");
       overlay.className = "info-overlay";
       overlay.innerHTML = '<button class="info-sulge" type="button">×</button><div class="info-tekst">' + tekst + '</div>';
-      var koht = infoLink.closest(".galerii-koht");
+      var koht = infoLink.closest(".galerii-koht") || document.querySelector(".galerii-koht");
       if (koht) koht.appendChild(overlay);
+      else document.body.appendChild(overlay);
       overlay.querySelector(".info-sulge").addEventListener("click", function () {
         overlay.remove();
       });
