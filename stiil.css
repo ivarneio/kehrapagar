@@ -885,8 +885,12 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
 }
 @keyframes galerii-paisu {
   0% { transform: scale(1); }
-  22% { transform: scale(1.14); }
+  22% { transform: scale(1.28); }
   100% { transform: scale(1); }
+}
+.galerii-rong.reageerib:hover {
+  transform: scale(1.28);
+  animation: none;
 }
 
 /* Versioon footeris (ainult GitHubi lehel) */

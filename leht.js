@@ -723,6 +723,9 @@
         rong.classList.remove("reageerib");
         void rong.offsetWidth;
         rong.classList.add("reageerib");
+        setTimeout(function() {
+          rong.classList.remove("reageerib");
+        }, 800);
       });
       konteiner.appendChild(rong);
       setTimeout(function () {
