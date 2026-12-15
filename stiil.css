@@ -915,14 +915,22 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
   -webkit-tap-highlight-color: transparent;
 }
 .toote-info-link {
-  display: block;
-  font-size: 0.9rem;
-  font-weight: bold;
-  color: #333;
+  display: inline;
+  font-size: inherit;
+  font-weight: inherit;
+  color: inherit;
   text-decoration: underline;
-  margin: 0.5rem 0;
+  margin: 0 0.5rem;
   cursor: pointer;
-  text-align: center;
+}
+.telli-link {
+  display: inline;
+  font-size: inherit;
+  font-weight: inherit;
+  color: inherit;
+  text-decoration: underline;
+  margin: 0 0.5rem;
+  cursor: pointer;
 }
 .info-overlay {
   position: absolute;
