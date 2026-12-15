@@ -928,7 +928,7 @@
     }
     // Näita mulle
     naitaRongadInPlace(pildid, silt, sisu);
-    // Lisa toote info link "Lisa tellimusse" alla
+    // Lisa toote info link "Lisa tellimusse" alla toote nupus
     var vanaInfo = document.querySelector(".toote-info-link");
     if (vanaInfo) vanaInfo.remove();
     var infoLink = document.createElement("a");
@@ -936,11 +936,11 @@
     infoLink.href = "#";
     infoLink.textContent = "Toote info";
     infoLink.setAttribute("data-tekst", tekst);
-    var telliLink = sisu.querySelector(".telli-link");
+    var telliLink = nupp.querySelector(".telli-link");
     if (telliLink) {
       telliLink.parentNode.insertBefore(infoLink, telliLink.nextSibling);
     } else {
-      sisu.appendChild(infoLink);
+      nupp.appendChild(infoLink);
     }
     // Tsentreeri mullid sujuvalt
     setTimeout(function () {
