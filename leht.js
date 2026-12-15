@@ -726,7 +726,6 @@
       konteiner.appendChild(rong);
       setTimeout(function () {
         rong.style.opacity = "1";
-        rong.style.transform = "scale(1)";
       }, viivitus);
       viivitus += 120;
     });
@@ -781,7 +780,6 @@
       kujud.appendChild(rong);
       setTimeout(function () {
         rong.style.opacity = "1";
-        rong.style.transform = "scale(1)";
       }, viivitus);
       rong.style.pointerEvents = "auto";
       rong.style.cursor = "pointer";
