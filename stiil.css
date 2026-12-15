@@ -879,6 +879,15 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
 .galerii-rong .toode {
   z-index: 1;
 }
+.galerii-rong.reageerib {
+  z-index: 20;
+  animation: galerii-paisu 1.15s ease;
+}
+@keyframes galerii-paisu {
+  0% { transform: scale(1); }
+  22% { transform: scale(1.14); }
+  100% { transform: scale(1); }
+}
 
 /* Versioon footeris (ainult GitHubi lehel) */
 .jalus .versioon {

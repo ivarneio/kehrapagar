@@ -709,23 +709,20 @@
       toode.style.borderRadius = "50%";
       rong.appendChild(ring);
       rong.appendChild(toode);
-      // Zoom hiirega ja telefonis
+      // Zoom nagu esilehe pildid
       rong.style.cursor = "pointer";
       rong.addEventListener("mouseenter", function() {
-        rong.style.transform = "scale(1.15)";
-        rong.style.zIndex = "10";
+        rong.classList.remove("reageerib");
+        void rong.offsetWidth;
+        rong.classList.add("reageerib");
       });
-      rong.addEventListener("mouseleave", function() {
-        rong.style.transform = "scale(1)";
-        rong.style.zIndex = String(idx);
+      rong.addEventListener("animationend", function() {
+        rong.classList.remove("reageerib");
       });
       rong.addEventListener("touchstart", function(e) {
-        rong.style.transform = "scale(1.15)";
-        rong.style.zIndex = "10";
-        setTimeout(function() {
-          rong.style.transform = "scale(1)";
-          rong.style.zIndex = String(idx);
-        }, 700);
+        rong.classList.remove("reageerib");
+        void rong.offsetWidth;
+        rong.classList.add("reageerib");
       });
       konteiner.appendChild(rong);
       setTimeout(function () {
