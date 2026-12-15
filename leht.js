@@ -597,6 +597,7 @@
     document.querySelectorAll('nav a[href="#tooted"]').forEach(function (a) {
       a.addEventListener("click", function (e) {
         e.preventDefault();
+        sulgeGalerii();
         sulgeTelliAeglaselt(function () {
           sulgeKoik();
           var tooted = document.getElementById("tooted");
@@ -613,6 +614,7 @@
     document.querySelectorAll("nav a[href='#firmast'], nav a[href='#kauplus'], nav a[href='#kontakt']").forEach(function (a) {
       a.addEventListener("click", function (e) {
         e.preventDefault();
+        sulgeGalerii();
         var id = a.getAttribute("href").slice(1);
         var leht = document.getElementById(id);
         if (!leht || !lava) return;
@@ -624,6 +626,7 @@
   document.querySelectorAll(".logo, .galerii-logo").forEach(function (logo) {
     logo.addEventListener("click", function (e) {
       e.preventDefault();
+      sulgeGalerii();
       function algusesse() {
         sulgeKoik();
         if (typeof sulgeVaade === "function") sulgeVaade();
