@@ -914,12 +914,15 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
   user-select: none;
   -webkit-tap-highlight-color: transparent;
 }
-.toote-info {
+.toote-info-link {
   display: block;
-  font-size: 0.75rem;
-  color: #666;
-  margin-top: 0.2rem;
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: #333;
+  text-decoration: underline;
+  margin: 0.5rem 0;
   cursor: pointer;
+  text-align: center;
 }
 .info-overlay {
   position: absolute;

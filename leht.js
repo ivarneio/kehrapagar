@@ -236,10 +236,6 @@
             link.textContent = "Lisa tellimusse";
             nupp.appendChild(link);
           }
-          var info = document.createElement("span");
-          info.className = "toote-info";
-          info.textContent = "Toote info";
-          nupp.appendChild(info);
           riba.appendChild(nupp);
         });
         seaVedaja(riba);
@@ -876,22 +872,18 @@
   }
 
   document.addEventListener("click", function (e) {
-    var infoNupp = e.target.closest ? e.target.closest(".toote-info") : null;
-    if (infoNupp) {
+    var infoLink = e.target.closest ? e.target.closest(".toote-info-link") : null;
+    if (infoLink) {
+      e.preventDefault();
       e.stopPropagation();
-      var nupp = infoNupp.closest(".pisi");
-      if (!nupp) return;
-      var tekst = tooteTekst(nupp);
-      if (!tekst) tekst = "Kirjeldust ei ole";
+      var tekst = infoLink.getAttribute("data-tekst") || "Kirjeldust ei ole";
       var vana = document.querySelector(".info-overlay");
       if (vana) vana.remove();
       var overlay = document.createElement("div");
       overlay.className = "info-overlay";
       overlay.innerHTML = '<button class="info-sulge" type="button">×</button><div class="info-tekst">' + tekst + '</div>';
-      var grupp = nupp.closest(".grupp");
-      var koht = document.querySelector(".galerii-koht");
+      var koht = infoLink.closest(".galerii-koht");
       if (koht) koht.appendChild(overlay);
-      else if (grupp) grupp.parentNode.insertBefore(overlay, grupp.nextSibling);
       overlay.querySelector(".info-sulge").addEventListener("click", function () {
         overlay.remove();
       });
@@ -936,6 +928,16 @@
     }
     // Näita mulle
     naitaRongadInPlace(pildid, silt, sisu);
+    // Lisa toote info link
+    var vanaInfo = document.querySelector(".toote-info-link");
+    if (vanaInfo) vanaInfo.remove();
+    var infoLink = document.createElement("a");
+    infoLink.className = "toote-info-link";
+    infoLink.href = "#";
+    infoLink.textContent = "Toote info";
+    infoLink.setAttribute("data-tekst", tekst);
+    var koht = sisu.closest(".galerii-koht");
+    if (koht) koht.appendChild(infoLink);
     // Tsentreeri mullid sujuvalt
     setTimeout(function () {
       var koht = sisu.closest(".galerii-koht");
