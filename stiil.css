@@ -59,9 +59,9 @@ html { scroll-behavior: smooth; }
 .foto-rong:hover { z-index: 20; }
 .foto-rong.reageerib { z-index: 20; animation: foto-paisu 1.15s ease; }
 @keyframes foto-paisu {
-  0% { transform: scale(1); }
-  22% { transform: scale(1.14); }
-  100% { transform: scale(1); }
+  0% { transform: translateX(-50%) scale(1); }
+  22% { transform: translateX(-50%) scale(1.14); }
+  100% { transform: translateX(-50%) scale(1); }
 }
 .ringid {
   position: fixed;
