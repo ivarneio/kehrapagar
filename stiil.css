@@ -1046,3 +1046,50 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
   -webkit-touch-callout: none;
   -webkit-user-drag: none;
 }
+
+/* Nähtamatu viisnurk - dünaamiline */
+.foto-rongad {
+  position: absolute;
+  z-index: 5;
+  left: 50%;
+  top: 4vh;
+  width: min(42vw, 36rem);
+  height: min(36vw, 28rem);
+  transform: translateX(-50%);
+}
+.foto-rong {
+  position: absolute;
+  width: min(18vw, 14rem);
+  height: min(18vw, 14rem);
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+.foto-rong:active {
+  transform: translateX(-50%) scale(1.35);
+  z-index: 30;
+}
+.foto-rong:nth-child(1) { left: 50%; top: 6%; }
+.foto-rong:nth-child(2) { left: 78%; top: 26%; }
+.foto-rong:nth-child(3) { left: 66%; top: 52%; }
+.foto-rong:nth-child(4) { left: 34%; top: 52%; }
+.foto-rong:nth-child(5) { left: 22%; top: 26%; }
+.foto-rong:nth-child(6) { left: 50%; top: 32%; }
+
+@media (max-width: 799px) {
+  .foto-rongad {
+    width: min(78vw, 20rem);
+    height: min(62vw, 16rem);
+    top: 0.5rem;
+    position: relative;
+  }
+  .foto-rong {
+    width: min(32vw, 7.5rem);
+    height: min(32vw, 7.5rem);
+  }
+  .foto-rong:nth-child(1) { left: 50%; top: 4%; }
+  .foto-rong:nth-child(2) { left: 76%; top: 22%; }
+  .foto-rong:nth-child(3) { left: 64%; top: 48%; }
+  .foto-rong:nth-child(4) { left: 36%; top: 48%; }
+  .foto-rong:nth-child(5) { left: 24%; top: 22%; }
+  .foto-rong:nth-child(6) { left: 50%; top: 28%; }
+}
