@@ -1035,3 +1035,10 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
   font-weight: 600;
   color: #2f7fd1;
 }
+
+.galerii-rong img, .pisi img, .toode {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-user-drag: none;
+}

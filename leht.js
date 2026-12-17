@@ -225,6 +225,8 @@
           var img = document.createElement("img");
           img.src = teed[0];
           img.alt = t.nimi || "";
+          img.draggable = false;
+          img.addEventListener("contextmenu", function(e) { e.preventDefault(); });
           nupp.appendChild(img);
           var silt = document.createElement("span");
           silt.className = "nimi";
@@ -741,6 +743,8 @@
       ring.style.width = "100%";
       ring.style.height = "100%";
       ring.style.objectFit = "contain";
+      ring.style.pointerEvents = "none";
+      ring.draggable = false;
       var toode = document.createElement("img");
       toode.className = "toode";
       toode.src = src;
@@ -750,6 +754,9 @@
       toode.style.height = "64%";
       toode.style.objectFit = "cover";
       toode.style.borderRadius = "50%";
+      toode.style.pointerEvents = "none";
+      toode.draggable = false;
+      toode.addEventListener("contextmenu", function(e) { e.preventDefault(); });
       rong.appendChild(ring);
       rong.appendChild(toode);
       // Zoom nagu esilehe pildid
@@ -814,6 +821,8 @@
       ring.style.width = "100%";
       ring.style.height = "100%";
       ring.style.objectFit = "contain";
+      ring.style.pointerEvents = "none";
+      ring.draggable = false;
       var toode = document.createElement("img");
       toode.className = "toode";
       toode.src = src;
@@ -823,6 +832,9 @@
       toode.style.height = "64%";
       toode.style.objectFit = "cover";
       toode.style.borderRadius = "50%";
+      toode.style.pointerEvents = "none";
+      toode.draggable = false;
+      toode.addEventListener("contextmenu", function(e) { e.preventDefault(); });
       rong.appendChild(ring);
       rong.appendChild(toode);
       kujud.appendChild(rong);
