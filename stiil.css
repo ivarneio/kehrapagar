@@ -1022,11 +1022,12 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
   font-size: .85rem;
 }
 .kaal-valik {
-  padding: .2rem .35rem;
+  padding: .15rem .25rem;
   border: 1px solid #ccc;
-  border-radius: .3rem;
-  font-size: .85rem;
+  border-radius: .25rem;
+  font-size: .8rem;
   background: #fff;
+  width: 4.5rem;
 }
 .kaal-hind {
   font-weight: 600;

@@ -230,38 +230,38 @@
           silt.className = "nimi";
           silt.textContent = t.nimi || "";
           nupp.appendChild(silt);
+          // Kringlitel (kg) lisa kaalu dropdown ja hind kohe nime alla
+          if (t.uhik === "kg") {
+            var kaalRida = document.createElement("span");
+            kaalRida.className = "kaal-hind-rida";
+            var valik = document.createElement("select");
+            valik.className = "kaal-valik";
+            ["0,5", "1,0", "1,5", "2,0"].forEach(function (k) {
+              var opt = document.createElement("option");
+              opt.value = k + " kg";
+              opt.textContent = k + " kg";
+              if (k === "1,0") opt.selected = true;
+              valik.appendChild(opt);
+            });
+            var hindSilt = document.createElement("span");
+            hindSilt.className = "kaal-hind";
+            var hinnad = t.hinnad || {};
+            function uuendaHind() {
+              var k = valik.value.replace(" kg", "").replace(",", ".");
+              var h = hinnad[k] || hinnad[k.replace(".", ",")] || t.hind || "";
+              hindSilt.textContent = h ? (h + " €") : "";
+            }
+            valik.addEventListener("change", uuendaHind);
+            uuendaHind();
+            kaalRida.appendChild(valik);
+            kaalRida.appendChild(hindSilt);
+            nupp.appendChild(kaalRida);
+          }
           if (/^(jah|ja|1|true)$/.test(String(t.tellitav || "").toLowerCase())) {
             var link = document.createElement("span");
             link.className = "telli-link";
             link.textContent = "Lisa tellimusse";
             nupp.appendChild(link);
-            // Kringlitel (kg) lisa kaalu dropdown ja hind
-            if (t.uhik === "kg") {
-              var kaalRida = document.createElement("span");
-              kaalRida.className = "kaal-hind-rida";
-              var valik = document.createElement("select");
-              valik.className = "kaal-valik";
-              ["0,5", "1,0", "1,5", "2,0"].forEach(function (k) {
-                var opt = document.createElement("option");
-                opt.value = k + " kg";
-                opt.textContent = k + " kg";
-                if (k === "1,0") opt.selected = true;
-                valik.appendChild(opt);
-              });
-              var hindSilt = document.createElement("span");
-              hindSilt.className = "kaal-hind";
-              var hinnad = t.hinnad || {};
-              function uuendaHind() {
-                var k = valik.value.replace(" kg", "").replace(",", ".");
-                var h = hinnad[k] || hinnad[k.replace(".", ",")] || t.hind || "";
-                hindSilt.textContent = h ? (h + " €") : "";
-              }
-              valik.addEventListener("change", uuendaHind);
-              uuendaHind();
-              kaalRida.appendChild(valik);
-              kaalRida.appendChild(hindSilt);
-              nupp.appendChild(kaalRida);
-            }
           }
           riba.appendChild(nupp);
         });
