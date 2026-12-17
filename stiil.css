@@ -991,17 +991,25 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
 }
 
 @media (max-width: 799px) {
+  .foto-rong {
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
+  }
   .foto-rong.suurendatud {
     position: fixed !important;
     left: 50% !important;
     top: 50% !important;
-    width: 90vw !important;
-    height: 90vw !important;
+    width: 92vw !important;
+    height: 92vw !important;
     transform: translate(-50%, -50%) !important;
     z-index: 9999 !important;
+    pointer-events: auto !important;
   }
-  .foto-rong.suurendatud .rong-pilt {
+  .foto-rong.suurendatud .rong-pilt,
+  .foto-rong.suurendatud .toode {
     width: 100%;
     height: 100%;
+    pointer-events: none;
   }
 }

@@ -1414,24 +1414,27 @@
     rong.addEventListener("animationend", function () {
       rong.classList.remove("reageerib");
     });
-    // Long-press zoom telefonis
+    // Long-press zoom telefonis - käitleme nii spanil kui piltidel
     var timer;
-    rong.addEventListener("touchstart", function (e) {
+    function alusta(e) {
       e.preventDefault();
+      e.stopPropagation();
       timer = setTimeout(function () {
         rong.classList.add("suurendatud");
-      }, 400);
-    }, { passive: false });
-    rong.addEventListener("touchend", function () {
+      }, 350);
+    }
+    function lopeta() {
       clearTimeout(timer);
       rong.classList.remove("suurendatud");
-    });
-    rong.addEventListener("touchcancel", function () {
-      clearTimeout(timer);
-      rong.classList.remove("suurendatud");
-    });
-    rong.addEventListener("contextmenu", function (e) {
-      e.preventDefault();
+    }
+    rong.addEventListener("touchstart", alusta, { passive: false });
+    rong.addEventListener("touchend", lopeta);
+    rong.addEventListener("touchcancel", lopeta);
+    rong.addEventListener("contextmenu", function (e) { e.preventDefault(); });
+    // Ka piltidel
+    rong.querySelectorAll("img").forEach(function (img) {
+      img.addEventListener("contextmenu", function (e) { e.preventDefault(); });
+      img.addEventListener("touchstart", alusta, { passive: false });
     });
   });
   function mahutaPildid() {
