@@ -759,24 +759,40 @@
       toode.addEventListener("contextmenu", function(e) { e.preventDefault(); });
       rong.appendChild(ring);
       rong.appendChild(toode);
-      // Zoom nagu esilehe pildid
+      // Zoom fullscreen kuni näpp on pildil
       rong.style.cursor = "pointer";
-      rong.addEventListener("mouseenter", function() {
-        rong.style.transform = "scale(1.28)";
-        rong.style.zIndex = "20";
-      });
-      rong.addEventListener("mouseleave", function() {
+      rong.style.transition = "opacity 0.4s ease, transform 0.4s ease";
+      function suurenda() {
+        var ringSuurus = parseFloat(rong.style.width) || 11;
+        var remPx = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;
+        var ringPx = ringSuurus * remPx;
+        var ekraan = Math.min(window.innerWidth, window.innerHeight);
+        var skaala = Math.max(2, ekraan / ringPx * 0.95);
+        rong.style.transform = "scale(" + skaala.toFixed(2) + ")";
+        rong.style.zIndex = "30";
+      }
+      function taandu() {
         rong.style.transform = "scale(1)";
-        rong.style.zIndex = "";
-      });
+        rong.style.zIndex = String(idx);
+      }
       rong.addEventListener("touchstart", function(e) {
-        rong.style.transform = "scale(1.28)";
-        rong.style.zIndex = "20";
-        setTimeout(function() {
-          rong.style.transform = "scale(1)";
-          rong.style.zIndex = "";
-        }, 800);
+        e.preventDefault();
+        e.stopPropagation();
+        suurenda();
+      }, { passive: false });
+      rong.addEventListener("touchend", function(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        taandu();
+      }, { passive: false });
+      rong.addEventListener("touchcancel", taandu);
+      rong.addEventListener("mousedown", function(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        suurenda();
       });
+      rong.addEventListener("mouseup", taandu);
+      rong.addEventListener("mouseleave", taandu);
       konteiner.appendChild(rong);
       setTimeout(function () {
         rong.style.opacity = "1";
