@@ -10,9 +10,9 @@
     "tooted": "Tooted",
     "telli": "Telli",
     "firmast": "Firmast",
-    "firmast_markus": "Lühike tekst tuleb hiljem tabelist.",
+    "firmast_markus": "Kehra Pagar on pereettevõte, mis küpsetab värskeid pagari- ja kondiitritooteid Kehra linnas. Meie tooted on valmistatud kohalikest toorainetest, traditsiooniliste retseptide järgi.",
     "kauplus": "Kauplus",
-    "kauplus_markus": "Aadress ja lahtiolek. See ei ole e-pood.",
+    "kauplus_markus": "Meie pood asub Kehra Grossi toidukaupluses, paremast kätt, pakiautomaadi taga. Ootame teid ostlema!",
     "kontakt": "Kontakt",
     "kontakt_markus": "Telefon ja aadress on ka jaluses.",
     "helista": "Helista ja telli",
@@ -40,7 +40,7 @@
     "grupp_kondiiter": "Kondiitritooted",
     "grupp_kypsised": "Küpsised",
     "grupp_tordid": "Tordid",
-    "kontakt_pikem": "Siin on aadress, lahtiolek ja kuidas kohale tulla. Täpsem tekst tuleb tabelist."
+    "kontakt_pikem": "Kehra Pagar OÜ. Telefon: 608 4453. Aadress: Kehra. Facebook: facebook.com/KehraPagar. Instagram: instagram.com/kehrapagar."
   },
   "ru": {
     "menu": "Меню",
@@ -53,9 +53,9 @@
     "tooted": "Продукты",
     "telli": "Заказать",
     "firmast": "О пекарне",
-    "firmast_markus": "Короткий текст позже придёт из таблицы.",
+    "firmast_markus": "Kehra Pagar — семейное предприятие, которое выпекает свежие хлебобулочные и кондитерские изделия в городе Kehra. Наша продукция изготовлена из местных ингредиентов по традиционным рецептам.",
     "kauplus": "Магазин",
-    "kauplus_markus": "Адрес и часы. Это не интернет-магазин.",
+    "kauplus_markus": "Наш магазин находится в продуктовом магазине Kehra Grossi, справа, за пакоматом. Ждём вас за покупками!",
     "kontakt": "Контакт",
     "kontakt_markus": "Телефон и адрес есть и внизу.",
     "helista": "Позвонить и заказать",
@@ -83,7 +83,7 @@
     "grupp_kondiiter": "Кондитерские",
     "grupp_kypsised": "Печенье",
     "grupp_tordid": "Торты",
-    "kontakt_pikem": "Здесь адрес, часы и как добраться. Точный текст позже придёт из таблицы."
+    "kontakt_pikem": "Kehra Pagar OÜ. Телефон: 608 4453. Адрес: Kehra. Facebook: facebook.com/KehraPagar. Instagram: instagram.com/kehrapagar."
   },
   "en": {
     "menu": "Menu",
@@ -96,9 +96,9 @@
     "tooted": "Products",
     "telli": "Order",
     "firmast": "About",
-    "firmast_markus": "A short text will come later from the sheet.",
+    "firmast_markus": "Kehra Pagar is a family business that bakes fresh bakery and confectionery products in Kehra. Our products are made from local ingredients, following traditional recipes.",
     "kauplus": "Shop",
-    "kauplus_markus": "Address and hours. This is not a web shop.",
+    "kauplus_markus": "Our shop is located in Kehra Grossi grocery store, on the right, behind the parcel machine. We welcome you to shop!",
     "kontakt": "Contact",
     "kontakt_markus": "Phone and address are also in the footer.",
     "helista": "Call and order",
@@ -126,6 +126,6 @@
     "grupp_kondiiter": "Confectionery",
     "grupp_kypsised": "Cookies",
     "grupp_tordid": "Cakes",
-    "kontakt_pikem": "Address, hours and how to get here. The fuller text will come from the sheet."
+    "kontakt_pikem": "Kehra Pagar OÜ. Phone: 608 4453. Address: Kehra. Facebook: facebook.com/KehraPagar. Instagram: instagram.com/kehrapagar."
   }
 }
