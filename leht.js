@@ -1581,7 +1581,7 @@
         kast.style.bottom = "auto";
       }
     }
-    aseta(document.querySelector(".ringid:not(.ringid-alla)"), 1, "ules");
+    aseta(document.querySelector(".ringid:not(.ringid-alla)"), 0.5, "ules");
     aseta(document.querySelector(".ringid-alla"), 0.5, "alla");
   }
   window.addEventListener("resize", function () {
