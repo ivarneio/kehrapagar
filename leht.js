@@ -786,6 +786,8 @@
         taandu();
       }, { passive: false });
       rong.addEventListener("touchcancel", taandu);
+      rong.addEventListener("mouseenter", suurenda);
+      rong.addEventListener("mouseleave", taandu);
       rong.addEventListener("mousedown", function(e) {
         e.preventDefault();
         e.stopPropagation();
