@@ -1414,6 +1414,25 @@
     rong.addEventListener("animationend", function () {
       rong.classList.remove("reageerib");
     });
+    // Long-press zoom telefonis
+    var timer;
+    rong.addEventListener("touchstart", function (e) {
+      e.preventDefault();
+      timer = setTimeout(function () {
+        rong.classList.add("suurendatud");
+      }, 400);
+    }, { passive: false });
+    rong.addEventListener("touchend", function () {
+      clearTimeout(timer);
+      rong.classList.remove("suurendatud");
+    });
+    rong.addEventListener("touchcancel", function () {
+      clearTimeout(timer);
+      rong.classList.remove("suurendatud");
+    });
+    rong.addEventListener("contextmenu", function (e) {
+      e.preventDefault();
+    });
   });
   function mahutaPildid() {
     var kast = document.querySelector(".foto-rongad");

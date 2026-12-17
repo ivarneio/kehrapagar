@@ -989,3 +989,19 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
     align-self: stretch;
   }
 }
+
+@media (max-width: 799px) {
+  .foto-rong.suurendatud {
+    position: fixed !important;
+    left: 50% !important;
+    top: 50% !important;
+    width: 90vw !important;
+    height: 90vw !important;
+    transform: translate(-50%, -50%) !important;
+    z-index: 9999 !important;
+  }
+  .foto-rong.suurendatud .rong-pilt {
+    width: 100%;
+    height: 100%;
+  }
+}
