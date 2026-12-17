@@ -414,6 +414,7 @@
     if (!leht || !lava) return;
     function ava() {
       sulgeKoik();
+      if (lava) lava.style.display = "none";
       document.querySelectorAll(".tekstileht").forEach(function (x) {
         if (x !== leht) { x.hidden = true; x.classList.remove("lahti"); }
       });
@@ -438,6 +439,7 @@
     taastaJarjekord();
     if (telli) paneTelliKinni();
     document.querySelectorAll(".tekstileht").forEach(function (x) { x.hidden = true; });
+    if (lava) lava.style.display = "";
   }
   var ajaluguSees = false;
   function paneAjalukku() {
