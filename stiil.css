@@ -49,7 +49,7 @@ html { scroll-behavior: smooth; }
   z-index: 1;
 }
 /* Galerii muster: ~20% kattuvus, kõik nähtavad */
-.foto-rong { width: clamp(10rem, 22vw, 16rem); height: clamp(10rem, 22vw, 16rem); }
+.foto-rong { width: clamp(12rem, 28vw, 22rem); height: clamp(12rem, 28vw, 22rem); }
 .foto-rong:nth-child(1) { left: 50%; top: 8%; transform: translateX(-50%); z-index: 3; }
 .foto-rong:nth-child(2) { left: 78%; top: 28%; transform: translateX(-50%); z-index: 4; }
 .foto-rong:nth-child(3) { left: 68%; top: 58%; transform: translateX(-50%); z-index: 5; }
