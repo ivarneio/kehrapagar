@@ -653,7 +653,7 @@
         viiTelliUles();
       });
     });
-    document.querySelectorAll("nav a[href='#firmast'], nav a[href='#kauplus'], nav a[href='#kontakt']").forEach(function (a) {
+    document.querySelectorAll("nav a[href="#firmast"], nav a[href="#kauplus"], nav a[href="#kontakt"], nav a[data-k="nav_kontakt"]").forEach(function (a) {
       a.addEventListener("click", function (e) {
         e.preventDefault();
         sulgeGalerii();
