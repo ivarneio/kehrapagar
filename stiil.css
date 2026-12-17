@@ -55,7 +55,7 @@ html { scroll-behavior: smooth; }
 .foto-rong:nth-child(3) { left: 68%; top: 58%; transform: translateX(-50%); z-index: 5; }
 .foto-rong:nth-child(4) { left: 32%; top: 58%; transform: translateX(-50%); z-index: 2; }
 .foto-rong:nth-child(5) { left: 22%; top: 28%; transform: translateX(-50%); z-index: 6; }
-.foto-rong:nth-child(6) { left: 50%; top: 35%; transform: translateX(-50%); z-index: 1; }
+.foto-rong:nth-child(6) { left: 50%; top: 35%; transform: translateX(-50%); z-index: 10; }
 .foto-rong:hover { z-index: 20; }
 .foto-rong.reageerib { z-index: 20; animation: foto-paisu 1.15s ease; }
 @keyframes foto-paisu {
