@@ -49,12 +49,13 @@ html { scroll-behavior: smooth; }
   z-index: 1;
 }
 /* Galerii muster: ~20% kattuvus, kõik nähtavad */
-.foto-rong:nth-child(1) { left: 2%; top: 0%; width: clamp(11.7rem, 31vw, 18.85rem); height: clamp(11.7rem, 31vw, 18.85rem); z-index: 3; }
-.foto-rong:nth-child(2) { left: 48%; top: 4%; width: clamp(14.3rem, 39vw, 23.4rem); height: clamp(14.3rem, 39vw, 23.4rem); z-index: 4; }
-.foto-rong:nth-child(3) { left: 18%; top: 22%; width: clamp(11.05rem, 28.6vw, 17.55rem); height: clamp(11.05rem, 28.6vw, 17.55rem); z-index: 5; }
-.foto-rong:nth-child(4) { left: 0%; top: 42%; width: clamp(10.4rem, 27.3vw, 16.25rem); height: clamp(10.4rem, 27.3vw, 16.25rem); z-index: 2; }
-.foto-rong:nth-child(5) { left: 58%; top: 38%; width: clamp(9.75rem, 26vw, 15.6rem); height: clamp(9.75rem, 26vw, 15.6rem); z-index: 6; }
-.foto-rong:nth-child(6) { left: 32%; top: 55%; width: clamp(9.1rem, 23.4vw, 14.3rem); height: clamp(9.1rem, 23.4vw, 14.3rem); z-index: 1; }
+.foto-rong { width: clamp(10rem, 22vw, 16rem); height: clamp(10rem, 22vw, 16rem); }
+.foto-rong:nth-child(1) { left: 50%; top: 8%; transform: translateX(-50%); z-index: 3; }
+.foto-rong:nth-child(2) { left: 78%; top: 28%; transform: translateX(-50%); z-index: 4; }
+.foto-rong:nth-child(3) { left: 68%; top: 58%; transform: translateX(-50%); z-index: 5; }
+.foto-rong:nth-child(4) { left: 32%; top: 58%; transform: translateX(-50%); z-index: 2; }
+.foto-rong:nth-child(5) { left: 22%; top: 28%; transform: translateX(-50%); z-index: 6; }
+.foto-rong:nth-child(6) { left: 50%; top: 35%; transform: translateX(-50%); z-index: 1; }
 .foto-rong:hover { z-index: 20; }
 .foto-rong.reageerib { z-index: 20; animation: foto-paisu 1.15s ease; }
 @keyframes foto-paisu {
@@ -119,12 +120,13 @@ html { scroll-behavior: smooth; }
     width: 7.2rem;
     height: 7.2rem;
   }
-  .foto-rong:nth-child(1) { left: 0; top: 0; width: 8.58rem; height: 8.58rem; }
-  .foto-rong:nth-child(2) { left: 28%; top: 1.2rem; width: 11.31rem; height: 11.31rem; }
-  .foto-rong:nth-child(3) { right: 0; top: 0; width: 10.14rem; height: 10.14rem; }
-  .foto-rong:nth-child(4) { left: 4%; top: 4.8rem; width: 9.1rem; height: 9.1rem; }
-  .foto-rong:nth-child(5) { right: 2%; top: 5rem; width: 8.06rem; height: 8.06rem; }
-  .foto-rong:nth-child(6) { left: 36%; top: 5.6rem; width: 7.54rem; height: 7.54rem; }
+  .foto-rong { width: 7rem; height: 7rem; }
+  .foto-rong:nth-child(1) { left: 50%; top: 0; transform: translateX(-50%); }
+  .foto-rong:nth-child(2) { left: 82%; top: 1.5rem; transform: translateX(-50%); }
+  .foto-rong:nth-child(3) { left: 70%; top: 4.5rem; transform: translateX(-50%); }
+  .foto-rong:nth-child(4) { left: 30%; top: 4.5rem; transform: translateX(-50%); }
+  .foto-rong:nth-child(5) { left: 18%; top: 1.5rem; transform: translateX(-50%); }
+  .foto-rong:nth-child(6) { left: 50%; top: 2.5rem; transform: translateX(-50%); }
 
 }
 body {
