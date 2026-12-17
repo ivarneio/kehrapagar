@@ -251,13 +251,16 @@
               var h = hinnad[k] || hinnad[k.replace(".", ",")] || t.hind || "";
               hindSilt.textContent = h ? (h + " €") : "";
             }
+            valik.addEventListener("mousedown", function (e) { e.stopPropagation(); });
+            valik.addEventListener("touchstart", function (e) { e.stopPropagation(); }, { passive: true });
+            valik.addEventListener("click", function (e) { e.stopPropagation(); });
             valik.addEventListener("change", function (e) {
               e.preventDefault();
               e.stopPropagation();
               uuendaHind();
             });
             valik.addEventListener("focus", function (e) {
-              e.preventDefault();
+              e.stopPropagation();
             });
             uuendaHind();
             kaalRida.appendChild(valik);
