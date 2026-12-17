@@ -1013,3 +1013,22 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
     pointer-events: none;
   }
 }
+
+.kaal-hind-rida {
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+  margin-top: .25rem;
+  font-size: .85rem;
+}
+.kaal-valik {
+  padding: .2rem .35rem;
+  border: 1px solid #ccc;
+  border-radius: .3rem;
+  font-size: .85rem;
+  background: #fff;
+}
+.kaal-hind {
+  font-weight: 600;
+  color: #2f7fd1;
+}

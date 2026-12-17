@@ -235,6 +235,33 @@
             link.className = "telli-link";
             link.textContent = "Lisa tellimusse";
             nupp.appendChild(link);
+            // Kringlitel (kg) lisa kaalu dropdown ja hind
+            if (t.uhik === "kg") {
+              var kaalRida = document.createElement("span");
+              kaalRida.className = "kaal-hind-rida";
+              var valik = document.createElement("select");
+              valik.className = "kaal-valik";
+              ["0,5", "1,0", "1,5", "2,0"].forEach(function (k) {
+                var opt = document.createElement("option");
+                opt.value = k + " kg";
+                opt.textContent = k + " kg";
+                if (k === "1,0") opt.selected = true;
+                valik.appendChild(opt);
+              });
+              var hindSilt = document.createElement("span");
+              hindSilt.className = "kaal-hind";
+              var hinnad = t.hinnad || {};
+              function uuendaHind() {
+                var k = valik.value.replace(" kg", "").replace(",", ".");
+                var h = hinnad[k] || hinnad[k.replace(".", ",")] || t.hind || "";
+                hindSilt.textContent = h ? (h + " €") : "";
+              }
+              valik.addEventListener("change", uuendaHind);
+              uuendaHind();
+              kaalRida.appendChild(valik);
+              kaalRida.appendChild(hindSilt);
+              nupp.appendChild(kaalRida);
+            }
           }
           riba.appendChild(nupp);
         });
@@ -1109,13 +1136,21 @@
       e.stopPropagation();
       var nimi = a.closest(".pisi") ? a.closest(".pisi").querySelector(".nimi").textContent : "";
       var toode = a.closest(".pisi");
+      var kaalValik = toode ? toode.querySelector(".kaal-valik") : null;
+      var valitudKaal = kaalValik ? kaalValik.value : (uhik === "kg" ? "1,0 kg" : "");
       var hindVaartus = toode ? (toode.getAttribute("data-hind") || "") : "";
+      if (kaalValik && toode) {
+        var hinnadAttr = {};
+        try { hinnadAttr = JSON.parse(toode.getAttribute("data-hinnad") || "{}"); } catch (e) {}
+        var k = valitudKaal.replace(" kg", "").replace(",", ".");
+        hindVaartus = hinnadAttr[k] || hinnadAttr[k.replace(".", ",")] || hindVaartus;
+      }
       var uhik = toode ? (toode.getAttribute("data-uhik") || "") : "";
       var pilt = toode && toode.querySelector("img") ? toode.querySelector("img").src : "";
       var hinnad = {};
       try { hinnad = JSON.parse(toode ? toode.getAttribute("data-hinnad") || "{}" : "{}"); } catch (err) {}
       if (nimi) {
-        lisaKorvi({ nimi: nimi, pilt: pilt, kaal: uhik === "kg" ? "1,0 kg" : "", kogus: "1", hind: hindVaartus, uhik: uhik, hinnad: hinnad });
+        lisaKorvi({ nimi: nimi, pilt: pilt, kaal: valitudKaal, kogus: "1", hind: hindVaartus, uhik: uhik, hinnad: hinnad });
       }
     });
     fetch("tellitavad.json")
