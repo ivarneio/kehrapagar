@@ -1028,6 +1028,7 @@ textarea { font: inherit; border: 1px solid var(--joon); background: #fff; color
   font-size: .8rem;
   background: #fff;
   width: 4.5rem;
+  touch-action: manipulation;
 }
 .kaal-hind {
   font-weight: 600;

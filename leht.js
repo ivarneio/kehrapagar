@@ -251,7 +251,14 @@
               var h = hinnad[k] || hinnad[k.replace(".", ",")] || t.hind || "";
               hindSilt.textContent = h ? (h + " €") : "";
             }
-            valik.addEventListener("change", uuendaHind);
+            valik.addEventListener("change", function (e) {
+              e.preventDefault();
+              e.stopPropagation();
+              uuendaHind();
+            });
+            valik.addEventListener("focus", function (e) {
+              e.preventDefault();
+            });
             uuendaHind();
             kaalRida.appendChild(valik);
             kaalRida.appendChild(hindSilt);
